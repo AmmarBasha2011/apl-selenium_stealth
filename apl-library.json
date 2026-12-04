@@ -1,0 +1,20 @@
+{
+  "name": "selenium_stealth",
+  "package": "selenium-stealth",
+  "version": "1.0.0",
+  "title": "مكتبة selenium_stealth — مكتبة selenium_stealth للغة APL للغة APL",
+  "description": "مكتبة selenium_stealth للغة APL. كلمات عربية للغة APL تلف حزمة selenium_stealth.",
+  "entry": "selenium_stealth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "selenium-stealth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "selenium_stealth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-selenium_stealth"
+}
